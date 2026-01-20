@@ -1,0 +1,5 @@
+package com.ey.atmmachine;
+
+public interface AtmInterface {
+    public void viewBalance()
+}
